@@ -1,0 +1,13 @@
+{
+  "name": "verdanza-landing",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Landing page da Verdanza",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.3"
+  }
+}
